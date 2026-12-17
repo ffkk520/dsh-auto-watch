@@ -1,6 +1,7 @@
 # 自动值守 · dsh-auto-watch
 
-[![npm version](https://img.shields.io/npm/v/dsh-auto-watch.svg)](https://www.npmjs.com/package/dsh-auto-watch)
+[![GitHub release](https://img.shields.io/github/v/release/ffkk520/dsh-auto-watch.svg?sort=semver)](https://github.com/ffkk520/dsh-auto-watch/releases)
+[![CI](https://github.com/ffkk520/dsh-auto-watch/actions/workflows/ci.yml/badge.svg)](https://github.com/ffkk520/dsh-auto-watch/actions/workflows/ci.yml)
 [![license MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![DSH plugin](https://img.shields.io/badge/DeepSeek%20Harness-plugin-1f883d.svg)](https://github.com/ffkk520/dsh-auto-watch)
 
@@ -36,16 +37,16 @@
 
 要求 DSH **≥ 0.3.0-rc.3**（`^0.3.0-rc.3`），开发/测试环境 Node.js ≥ 20。
 
-在 DSH 里执行：
+当前从 GitHub 安装（npm 包 `dsh-auto-watch` 的清单已准备好，但尚未上架；上架后会把下面的安装命令换成 `dsh-auto-watch@0.6.8`）。在 DSH 里执行：
 
 ```js
 plugin_manager({
   action: 'install_bundle',
-  target: 'dsh-auto-watch@0.6.8',
+  target: 'git+https://github.com/ffkk520/dsh-auto-watch.git#v0.6.8',
 })
 ```
 
-也可以在插件管理界面里按包名 `dsh-auto-watch` 安装。安装后在会话右上角点「自动值守」即可；无需重启。
+`target` 用 Release tag 固定了版本；也可以用 `#main` 跟最新提交。安装过程需要本机能访问 GitHub。安装后在会话右上角点「自动值守」即可；无需重启。
 
 卸载：
 
