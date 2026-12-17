@@ -1,0 +1,66 @@
+{
+  "name": "dsh-auto-watch",
+  "version": "0.6.8",
+  "description": "Unattended session watchdog for DeepSeek Harness: retries transient failures, fails over to backup models, recovers stalled streams, and safely answers eligible choice cards.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "auto-watch",
+    "watchdog",
+    "failover",
+    "unattended",
+    "session-recovery"
+  ],
+  "author": "ffkk520",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ffkk520/dsh-auto-watch.git"
+  },
+  "homepage": "https://github.com/ffkk520/dsh-auto-watch#readme",
+  "bugs": {
+    "url": "https://github.com/ffkk520/dsh-auto-watch/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "icon.png",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.3"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": ">=3.18.1 <4"
+  },
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "3.20.1"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js && node --check client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}

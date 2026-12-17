@@ -1,0 +1,20 @@
+- insert:
+    - id: auto-watch
+      # Must match the package name — the loader imports this specifier.
+      name: "dsh-auto-watch"
+      config:
+        mode: rule
+        enabled: true
+        autoAnswer: true
+        preferRecommended: true
+        recoverProviderFailures: true
+        recoverStalledTurns: true
+        backupModels: []
+        idleTimeoutMs: 90000
+        sameModelRetries: 1
+        loopRetries: 1
+        retryBackoffMs: 500
+        cooldownMs: 60000
+        actionBudgetPerMinute: 12
+        maxAutoAnswersPerMinute: 3
+        auditFile: ""

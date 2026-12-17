@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Auto Watch",
+    "description": "Unattended recovery for DeepSeek Harness sessions: retry transient failures, recover stalled streams, fail over to up to three backup models on quota or model errors, and answer eligible choice cards under a conservative safety policy. Choose Off, Rule Watch, or Rule + Bypass Model; pause per session and inspect local audit records. Never auto-approves permissions.",
+    "detail": "docs/DETAIL.md"
+  }
+}
