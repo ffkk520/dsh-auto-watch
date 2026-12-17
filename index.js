@@ -302,7 +302,6 @@ function sleepUnlessAborted(ms, signal) {
       signal?.removeEventListener?.('abort', onAbort);
       resolve(true);
     }, Math.max(0, ms));
-    timer.unref?.();
     signal?.addEventListener?.('abort', onAbort, { once: true });
   });
 }
@@ -643,7 +642,6 @@ async function invokeBypass(ctx, cfg, payload, parentSignal) {
     timedOut = true;
     try { controller.abort(); } catch (_) { /* ignore */ }
   }, BYPASS_TIMEOUT_MS);
-  timer.unref?.();
   const onAbort = () => { try { controller.abort(); } catch (_) { /* ignore */ } };
   if (parentSignal) {
     if (parentSignal.aborted) onAbort();
@@ -905,7 +903,6 @@ function nextWithTimeout(iterator, ms, onTimeout, signal) {
       try { onTimeout?.(); } catch {}
       resolve({ kind: 'timeout' });
     }, ms);
-    timer.unref?.();
   });
   return Promise.race([safe.then(convert), timeout, abortPromise]).finally(() => {
     clearTimeout(timer);

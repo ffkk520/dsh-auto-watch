@@ -1,6 +1,6 @@
 {
   "name": "dsh-auto-watch",
-  "version": "0.6.8",
+  "version": "0.6.9",
   "description": "Unattended session watchdog for DeepSeek Harness: retries transient failures, fails over to backup models, recovers stalled streams, and safely answers eligible choice cards.",
   "keywords": [
     "dsh-plugin",

@@ -2,6 +2,16 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/)。
 
+## 0.6.9 — 2026-12-17
+
+### 修复
+
+- 重试退避、旁路模型超时、流空闲看门狗使用的定时器保持事件循环活跃，不再 `unref`；修复 Node.js 20/22 下部分恢复与看门狗用例被测试运行器判为挂起（`Promise resolution is still pending but the event loop has already resolved`）的问题。真实 DSH 进程里行为不变，且等待重试期间定时器不会被回收。
+
+### 测试
+
+- 45 项用例在 Node.js 20.20.2、22.24.0、24.14.1 下全部通过。
+
 ## 0.6.8 — 2026-12-17
 
 ### 修复

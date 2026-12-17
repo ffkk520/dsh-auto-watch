@@ -9,7 +9,7 @@
 
 入口在会话右上角，名字就叫「**自动值守**」。盾牌图标的颜色表示状态：🟢 绿色 = 值守中 · 🟡 黄色 = 已暂停 · ⚪ 白色 = 已关闭。
 
-> 当前版本 `0.6.8`，面向 DSH `0.3.0-rc.3` 构建与验证。
+> 当前版本 `0.6.9`，面向 DSH `0.3.0-rc.3` 构建与验证。
 
 ## 它能做什么
 
@@ -37,12 +37,12 @@
 
 要求 DSH **≥ 0.3.0-rc.3**（`^0.3.0-rc.3`），开发/测试环境 Node.js ≥ 20。
 
-当前从 GitHub 安装（npm 包 `dsh-auto-watch` 的清单已准备好，但尚未上架；上架后会把下面的安装命令换成 `dsh-auto-watch@0.6.8`）。在 DSH 里执行：
+当前从 GitHub 安装（npm 包 `dsh-auto-watch` 的清单已准备好，但尚未上架；上架后会把下面的安装命令换成 `dsh-auto-watch@0.6.9`）。在 DSH 里执行：
 
 ```js
 plugin_manager({
   action: 'install_bundle',
-  target: 'git+https://github.com/ffkk520/dsh-auto-watch.git#v0.6.8',
+  target: 'git+https://github.com/ffkk520/dsh-auto-watch.git#v0.6.9',
 })
 ```
 
